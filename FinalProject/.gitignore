@@ -1,0 +1,28 @@
+# Ignore build output
+bin/
+obj/
+out/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Build logs
+*.log
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Publish output
+publish/
+*.pubxml
+*.Publish.xml
+
+# Temporary files
+*.tmp
+*.temp
+
+# Config (optional, keep appsettings.Development.json private)
+appsettings.Development.json
